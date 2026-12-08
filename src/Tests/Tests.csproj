@@ -2,7 +2,7 @@
   <PropertyGroup>
     <TargetFramework>net9.0</TargetFramework>
     <OutputType>Exe</OutputType>
-    <NoWarn>$(NoWarn);CS0649;CS8618;CS0105;xUnit1013;xUnit1051</NoWarn>
+    <NoWarn>$(NoWarn);CS0649;CS8618;CS0105</NoWarn>
     <RootNamespace>testing</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
