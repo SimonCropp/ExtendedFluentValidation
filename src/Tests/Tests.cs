@@ -1,4 +1,5 @@
-﻿namespace ExtendedFluentValidationTests;
+﻿// ReSharper disable MethodHasAsyncOverload
+namespace ExtendedFluentValidationTests;
 
 public class Tests
 {
