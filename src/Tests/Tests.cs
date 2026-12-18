@@ -1004,7 +1004,7 @@ public class Tests
                       FormattedMessagePlaceholderValues: {
                         PropertyName: Not Nullable,
                         PropertyPath: NotNullable,
-                        PropertyValue: 
+                        PropertyValue:
                       }
                     },
                     {
@@ -1015,7 +1015,7 @@ public class Tests
                       FormattedMessagePlaceholderValues: {
                         PropertyName: Nullable,
                         PropertyPath: Nullable,
-                        PropertyValue: 
+                        PropertyValue:
                       }
                     }
                   ],
